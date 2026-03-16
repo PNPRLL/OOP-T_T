@@ -1,3 +1,4 @@
+<<<<<<< HEAD:OOP Final Test Term2 2568/Main.java
 import java.awt.Dimension;
 import java.awt.Toolkit;
 
@@ -23,4 +24,10 @@ public class Main {
         // 6. เซ็ตตำแหน่งให้ LoggingGUI อยู่ทางขวา (เอาพิกัด X ของ MainGUI บวกกับความกว้างของมันเอง)
         loggingGUI.setLocation(startX + mainGUI.getWidth(), startY);
     }
+=======
+public class Main {
+    public static void main(String[] args) {
+        new ClockGUI();
+    }
+>>>>>>> 1c526ac52ccdf540a59276422282bb05318eaa9b:Main.java
 }
